@@ -1,6 +1,6 @@
 # Contribution Guide
 
-Thank you for your interest in my projects!✨ Contributions of any size are very welcome, from fixing a typo to adding a new feature.
+Thank you 💛 for your interest in my projects! Contributions of any size are very welcome ✨, from fixing a typo to adding a new feature.
 
 This guide applies to all my repositories. If a repository has its own `CONTRIBUTING.md`, follow that one instead.
 
